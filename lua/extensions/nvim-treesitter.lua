@@ -1,6 +1,7 @@
 return {
 	"nvim-treesitter/nvim-treesitter",
 	lazy = false,
+	branch = "main",
 	build = ":TSUpdate",
 
 	configs = function()
@@ -28,6 +29,7 @@ return {
 				"php_only",
 				"phpdoc",
 				"blade",
+				"prisma",
 			},
 			sync_install = false,
 			auto_install = true,

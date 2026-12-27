@@ -37,7 +37,7 @@ require("lazy").setup({
 	-- install = { colorscheme = { "OceanicNext" } },
 	-- install = { colorscheme = { "palenight" } },
 	-- install = { colorscheme = { "darcula" } },
-	install = { colorscheme = { "catppuccin-mocha" } },
+	install = { colorscheme = { "kanagawa" } },
 
 	-- automatically check for plugin updates
 	checker = { enabled = true },

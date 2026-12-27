@@ -5,7 +5,10 @@ return {
 		require("kanagawa").setup({
 			compile = true,
 			transparent = true,
-			theme = "dragon",
+			theme = "wave",
+			background = {
+				dark = "wave",
+			},
 			overrides = function(colors)
 				return {
 					["@markup.link.url.markdown_inline"] = { link = "Special" }, -- (url)

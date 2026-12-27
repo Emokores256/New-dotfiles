@@ -12,7 +12,9 @@ end)
 vim.keymap.set({ "n", "v" }, "<leader>ca", vim.lsp.buf.code_action, { desc = "LSP Code Actions" })
 
 -- Database manager
-vim.keymap.set({ "n", "v" }, "<leader>db", require("dbee").open())
+vim.keymap.set({ "n", "v" }, "<leader>db", function()
+	require("dbee").open()
+end, { desc = "Open [D]ata[B]ase manager" })
 
 -- keymaps for fzf
 vim.keymap.set("n", "<leader>ff", function()
@@ -51,7 +53,7 @@ vim.keymap.set("n", "gl", function()
 	vim.diagnostic.open_float()
 end, { desc = "Open the next diagnostic in floated window" })
 
--- Pane navigaitons
+-- Pane navigations
 vim.keymap.set("n", "<C-h>", ":wincmd h<CR>", { silent = true, desc = "Move to left pane" })
 vim.keymap.set("n", "<C-j>", ":wincmd j<CR>", { silent = true, desc = "Move to lower pane" })
 vim.keymap.set("n", "<C-k>", ":wincmd k<CR>", { silent = true, desc = "Move to upper pane" })

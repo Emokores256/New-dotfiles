@@ -82,14 +82,14 @@ vim.api.nvim_create_autocmd("FileType", {
 })
 
 -- Enable markdown treesitter for Avante filetype
-vim.api.nvim_create_autocmd("FileType", {
-	pattern = "Avante",
-	callback = function()
-		vim.treesitter.start(nil, "markdown")
-	end,
-})
-
--- Lua example for auto-reloading modified files in Neovim
+-- vim.api.nvim_create_autocmd("FileType", {
+-- 	pattern = "Avante",
+-- 	callback = function()
+-- 		vim.treesitter.start(nil, "markdown")
+-- 	end,
+-- })
+--
+-- -- Lua example for auto-reloading modified files in Neovim
 vim.api.nvim_create_autocmd({ "FocusGained", "TermLeave", "BufEnter", "WinEnter", "CursorHold", "CursorHoldI" }, {
 	callback = function()
 		if vim.bo.modified then
